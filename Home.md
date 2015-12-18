@@ -51,7 +51,7 @@ We will use username:web and password:web
 
 `sudo /etc/intit.d/apache2 restart`
 
-Your page should be available at <your-ip>:80
+The page should be available at `192.168.248.3`
 
        
       
