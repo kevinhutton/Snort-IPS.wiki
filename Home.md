@@ -2,14 +2,14 @@ Welcome to the Snort-IPS wiki!
 
 # Using Snort as an Intrusion Prevention system 
 
-
-
 ### Setup Victim Webserver
 
 ##### Setup Ubuntu Desktop or Ubuntu server virtual machine which will host victim webserver.
+* Machine should have 2 virtual adapters
 
 
-Install apache webserver 
+
+##### Install apache webserver 
 
 
       sudo apt-get install apache2  apache2-utils
@@ -21,7 +21,7 @@ Install apache webserver
 
  I change it to contain the single line `This is the victim webserver`
 
-Enable apache http basic authentication
+##### Enable apache http basic authentication
 
 `vim /etc/apache2/sites-available/000-default.conf`
 
@@ -40,6 +40,12 @@ Enable apache http basic authentication
 
 `</Directory>`
 
+##### Add Credentials 
+
+We will use username:web and password:web
+
+
+`sudo htpasswd /etc/apache2/.htpasswd web`
 
 
 
