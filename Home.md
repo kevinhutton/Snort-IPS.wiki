@@ -47,7 +47,11 @@ We will use username:web and password:web
 
 `sudo htpasswd /etc/apache2/.htpasswd web`
 
+##### Restart Apache Webserver
 
+`sudo /etc/intit.d/apache2 restart`
+
+Your page should be available at <your-ip>:80
 
        
       
